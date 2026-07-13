@@ -1,0 +1,4 @@
+com\hotelbooking\BackendApplication.class
+com\hotelbooking\controller\BookingController.class
+com\hotelbooking\model\BookingRequest.class
+com\hotelbooking\model\BookingResponse.class
